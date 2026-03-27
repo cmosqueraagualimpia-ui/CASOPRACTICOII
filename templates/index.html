@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notificaciones de Pedido</title>
+    <link rel="stylesheet" href="/CASOPRACTICOII/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📦 Sistema de Pedidos</h1>
+
+        <form method="POST">
+            <label>Estado del pedido:</label>
+            <select name="estado">
+                <option value="enviado">Enviado</option>
+                <option value="entregado">Entregado</option>
+                <option value="cancelado">Cancelado</option>
+            </select>
+
+            <label>Canal de notificación:</label>
+            <select name="canal">
+                <option value="email">Email</option>
+                <option value="sms">SMS</option>
+                <option value="push">Push</option>
+            </select>
+
+            <button type="submit">Actualizar Pedido</button>
+        </form>
+
+        <p>{{ mensaje }}</p>
+    </div>
+
+</body>
+</html>
